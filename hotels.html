@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Menu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="http://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<script>
+function bookNow(){
+  Swal.fire({
+    icon: "success",
+    title: "Booking Confirmed!",
+    text: "Your room has been booked successfully."
+  });
+}
+</script>
+
+<body class="bg-gradient-to-r from-pink-500 to-purple-500">
+
+  <h1 class="text-4xl font-bold text-center bg-clip-text text-transparent my-8 bg-gradient-to-r from-pink-500 via-purple-900 to-blue-500">
+   Hotels
+  </h1>
+
+  <div class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg shadow-lg">
+
+    <!-- 4 Columns Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+  <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">Royal Palace Hotel</h2>
+    <p class="text-pink-900 text-sm">📍 Chennai</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹2999/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+
+<!-- Card 2 -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">Ocean View Resort</h2>
+    <p class="text-pink-900 text-sm">📍 Goa</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹3999/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+
+<!-- Card 3 -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">Luxury Stay Inn</h2>
+    <p class="text-pink-900 text-sm"> Bengaluru</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹4999/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+
+<!-- Card 4 -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=600" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">Grand Residency</h2>
+    <p class="text-pink-900 text-sm"> Madurai</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹2499/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+
+<!-- Card 5 -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://images.unsplash.com/photo-1455587734955-081b22074882?w=600" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">Green Park Hotel</h2>
+    <p class="text-pink-900 text-sm"> Ooty</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹3499/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+
+<!-- Card 6 -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://images.unsplash.com/photo-1522798514-97ceb8c4f1c8?w=600" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">Paradise Resort</h2>
+    <p class="text-pink-900 text-sm"> Kodaikanal</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹4599/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+
+<!-- Card 7 -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=600" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">Elite Residency</h2>
+    <p class="text-pink-900 text-sm"> Coimbatore</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹2799/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+
+<!-- Card 8 -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=600" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">Golden Palace Hotel</h2>
+    <p class="text-pink-900 text-sm">Hyderabad</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹5299/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+
+<!-- Card 9 -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">City Comfort Inn</h2>
+    <p class="text-pink-900 text-sm"> Trichy</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹2299/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+
+<!-- Card 10 -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">Beachside Resort</h2>
+    <p class="text-pink-900 text-sm">Pondicherry</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹4899/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+
+<!-- Card 11 -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://tse3.mm.bing.net/th/id/OIP.OzVzwFVimxbG15-Z43qVRQHaDt?rs=1&pid=ImgDetMain&o=7&rm=3" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">Premium Suites</h2>
+    <p class="text-pink-900 text-sm">Kochi</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹5599/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+
+<!-- Card 12 -->
+<div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+  <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=600" class="w-full h-48 object-cover">
+  <div class="p-4">
+    <h2 class="text-xl font-bold">Mountain View Hotel</h2>
+    <p class="text-pink-900 text-sm"> Munnar</p>
+    <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+    <button class="bg-gradient-to-r from-gray-500 to-gray-600 rounded-lg mt-2 mr-8 p-2">₹3799/Night</button>
+    <button onclick="bookNow()" class="bg-gradient-to-r from-pink-500 to-purple-500 rounded-lg mt-2 ml-8 p-2">Book Now</button>
+  </div>
+</div>
+

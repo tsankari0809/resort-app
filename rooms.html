@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Menu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="http://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<script>
+function bookNow(){
+  Swal.fire({
+    icon: "success",
+    title: "Booking Confirmed!",
+    text: "Your room has been booked successfully."
+  });
+}
+</script>
+
+<body class="bg-gradient-to-r from-blue-500 to-purple-500">
+
+  <h1 class="text-4xl font-bold text-center bg-clip-text text-transparent my-8 bg-gradient-to-r from-pink-500 via-purple-900 to-blue-500">
+   Rooms
+  </h1>
+
+  <div class="bg-gradient-to-r from-white-500 to-purple-500 rounded-lg shadow-lg">
+
+ <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    
+
+  <!-- 1 -->
+  <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600" class="w-full h-48 object-cover">
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Deluxe Room</h2>
+      <p class="text-sm text-blue-900"> King Bed <br>  2 Guests <br>  WiFi</p>
+      <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+
+      <div class="flex justify-between mt-3">
+        <button class="bg-gray-600 text-white px-3 py-2 rounded-lg">₹2499</button>
+        <button onclick="bookNow()" class="bg-pink-500 text-white px-3 py-2 rounded-lg">Book Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+    <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=600" class="w-full h-48 object-cover">
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Luxury Suite</h2>
+      <p class="text-sm text-blue-900"> King Bed <br> 2 Guests <br>  Bath</p>
+      <p class="text-yellow-500 text-lg">★★★★★</p>
+
+      <div class="flex justify-between mt-3">
+        <button class="bg-gray-600 text-white px-3 py-2 rounded-lg">₹4999</button>
+        <button onclick="bookNow()" class="bg-pink-500 text-white px-3 py-2 rounded-lg">Book Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600" class="w-full h-48 object-cover">
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Family Room</h2>
+      <p class="text-sm text-blue-900">2 Beds <br> 4 Guests <br> TV</p>
+      <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+
+      <div class="flex justify-between mt-3">
+        <button class="bg-gray-600 text-white px-3 py-2 rounded-lg">₹3999</button>
+        <button onclick="bookNow()" class="bg-pink-500 text-white px-3 py-2 rounded-lg">Book Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600" class="w-full h-48 object-cover">
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Single Room</h2>
+      <p class="text-sm text-blue-900"> Single Bed <br> 1 Guest <br> AC</p>
+      <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+
+      <div class="flex justify-between mt-3">
+        <button class="bg-gray-600 text-white px-3 py-2 rounded-lg">₹1499</button>
+        <button onclick="bookNow()" class="bg-pink-500 text-white px-3 py-2 rounded-lg">Book Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600" class="w-full h-48 object-cover">
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Double Room</h2>
+      <p class="text-sm text-blue-900"> Double Bed <br> 2 Guests <br> Breakfast</p>
+      <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+
+      <div class="flex justify-between mt-3">
+        <button class="bg-gray-600 text-white px-3 py-2 rounded-lg">₹2299</button>
+        <button onclick="bookNow()" class="bg-pink-500 text-white px-3 py-2 rounded-lg">Book Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+    <img src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=600" class="w-full h-48 object-cover">
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Executive Room</h2>
+      <p class="text-sm text-blue-900"> Queen Bed <br> 2 Guests <br> Desk</p>
+      <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+
+      <div class="flex justify-between mt-3">
+        <button class="bg-gray-600 text-white px-3 py-2 rounded-lg">₹3299</button>
+        <button onclick="bookNow()" class="bg-pink-500 text-white px-3 py-2 rounded-lg">Book Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+    <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600" class="w-full h-48 object-cover">
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Premium Suite</h2>
+      <p class="text-sm text-blue-900"> King Bed <br> 3 Guests <br> Luxury</p>
+      <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+
+      <div class="flex justify-between mt-3">
+        <button class="bg-gray-600 text-white px-3 py-2 rounded-lg">₹5999</button>
+        <button onclick="bookNow()" class="bg-pink-500 text-white px-3 py-2 rounded-lg">Book Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:scale-105 duration-300">
+    <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=600" class="w-full h-48 object-cover">
+    <div class="p-4">
+      <h2 class="text-xl font-bold">Honeymoon Suite</h2>
+      <p class="text-sm text-blue-900"> King Bed <br> Couple <br> Romantic</p>
+      <p class="text-yellow-500 text-lg"> &#9733; &#9733; &#9733; &#9733; &#9733;</p>
+
+      <div class="flex justify-between mt-3">
+        <button class="bg-gray-600 text-white px-3 py-2 rounded-lg">₹6999</button>
+        <button onclick="bookNow()" class="bg-pink-500 text-white px-3 py-2 rounded-lg">Book Now</button>
+      </div>
+    </div>
+  </div>
+
+</div>
